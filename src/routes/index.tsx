@@ -11,7 +11,7 @@ import { AiAssistant } from "@/components/AiAssistant";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "EvolveGit — One ID for Education, Health & SOS Services" },
+      { title: "EvolveGit - One ID for Education, Health & SOS Services" },
       {
         name: "description",
         content:
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/")({
       },
       {
         property: "og:title",
-        content: "EvolveGit — One ID for Education, Health & SOS Services",
+        content: "EvolveGit - One ID for Education, Health & SOS Services",
       },
       {
         property: "og:description",
